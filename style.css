@@ -1,0 +1,204 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+header{
+    border-bottom: 1px solid white;
+    background-color: white;
+}
+h2{
+    display: inline;
+    position: absolute;
+    margin-top: -8px;
+    padding-left: 20px;
+    font-family:sans-serif;
+}
+nav {
+    position: relative;
+    display:flex;
+    justify-content: end;
+    flex-wrap: wrap;
+    margin-right: 80px;
+    margin-top: 10px;
+    padding-bottom: 8px;
+}
+nav a{
+    margin-left: 10px;
+    text-decoration: none;
+    color: black;
+    font-family:sans-serif;
+    opacity: 0.7;
+    
+}
+nav a:hover{
+    font-weight: bold;
+    opacity: 1;
+
+}
+span{
+    color: aqua;
+}
+.papa{
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+}
+h1{
+    font-family:sans-serif;
+    margin: 0px;
+}
+
+.input2{
+    color: aqua;
+    background-color: white;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-color: rgba(0, 255, 255,0.4);
+    border-radius: 10px;
+    
+}
+.input2:hover{
+    background-color: aqua;
+    color: black;
+}
+.lediv{
+    width: 550px;
+    padding: 30px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: white;
+    text-align: justify;
+    position: absolute;
+    margin: 20px;
+    margin-top: 450px;
+    
+}
+.h11{
+    background-color:white;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+h3{
+    font-size: 40px;
+    font-family:sans-serif;
+}
+.div1{
+    margin-top: 10px;
+    border:1px solid white;
+    border-radius: 5px;
+    width: 350px;
+    margin-left: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.div3{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    padding-left:100px ;
+    padding-right: 100px;
+}
+p{
+    font-family:  serif;
+}
+h4{
+    color: aqua;
+}
+.div1:hover{
+    background-color: rgb(192, 255, 255);
+}
+.mama{
+    width:100% ;
+}
+.div5{
+    width: 500px;
+}
+h6{
+    font-size: 40px;
+    margin: 0px;
+}
+h5{
+    color: aqua;
+}
+.input1{
+    color: white;
+    background-color:aqua;
+    padding: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-color: rgba(0, 255, 255,0.4);
+    border-radius: 5px;
+}
+.div6{
+    width: 500px;
+    padding-top: 70px;
+}
+.div7{
+    margin-bottom: 5px;
+}
+.h4vi{
+    margin-bottom:0px ;
+    color: black;
+}
+.p13{
+    margin-top: 0px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 10px;
+}
+.input3{
+    color: black;
+    font-weight: bold;
+    background-color: aqua;
+    border-color: aqua;
+}
+.image4{
+    width:100% ;
+    height: 200px;
+    object-fit: cover;
+}
+.div8:hover{
+    color:rgba(0, 255, 255,0.4) ;
+}
+.div8{
+    width: 500px;
+    padding: 20px;
+}
+@keyframes premier{
+    from{
+        transform: translateX(-100px);
+        opacity: 0;
+    }to{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+.lediv{
+    animation: premier 4s;
+}
+.div65{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    padding-left:200px ;
+    padding-right: 200px;
+}
+@keyframes deuxieme{
+    from{
+        background-color: rgb(198, 198, 250);
+        opacity: 0.5;
+    }to{
+        background-color: none;
+        opacity: 1;
+    }
+}
+.image4{
+    animation: deuxieme 10s;
+}
